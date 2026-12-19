@@ -1,6 +1,31 @@
 {
   "dependencies": {
-    "live-server": "^1.2.2",
-    "systeminformation": "^5.33.1"
-  }
+    "live-server": "^1.2.0",
+    "systeminformation": "^5.33.1",
+    "typescript": "^7.1.2"
+  },
+  "name": "foxfatch",
+  "version": "0.0.1",
+  "description": "fastfetch-like browser utility",
+  "main": "src/app/index.html",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "tsc-main": "tsc ./src/mainScript.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://IamMykytko@github.com/IamMykytko/foxfatch.git"
+  },
+  "keywords": [
+    "utility"
+  ],
+  "author": "IamMykytko",
+  "license": "GPL-3.0-or-later",
+  "bugs": {
+    "url": "https://github.com/IamMykytko/foxfatch/issues"
+  },
+  "homepage": "https://github.com/IamMykytko/foxfatch#readme"
 }
