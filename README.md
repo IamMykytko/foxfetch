@@ -1,4 +1,4 @@
-# foxfatch
+# foxfetch
 ---
 
 ## Overview
