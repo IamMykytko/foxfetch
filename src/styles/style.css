@@ -11,7 +11,7 @@ body {
     color: #ffffff;
 }
 
-/* Termianl */
+/* Terminal */
 #terminal {
     display: flex;
     flex-direction: column;
