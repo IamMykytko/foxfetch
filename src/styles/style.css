@@ -7,19 +7,65 @@
 body {
     height: 100vh;
     width: 100%;
-    background-color: #232627;
+    background-color: #131617;
+
+    font-family: Consolas, Courier New, Lucida Console, Monaco, Ubuntu Mono;
     color: #ffffff;
 }
 
+/* main */
+
+main {}
+
 /* Terminal */
+#terminal-padding {
+    padding: 14vh 8%;
+}
+
 #terminal {
+    background: #232627;
+    width: 100%;
+    min-height: 65vh;
+
     display: flex;
     flex-direction: column;
-    justify-content: center;
+
+    border: 2px solid #505050;
+    border-radius: 15px;
 }
 
 #terminal-title {
     display: flex;
     justify-content: center;
-    font-size: 1em;
+
+    font-size: 1.2em;
+    line-height: 1.8em;
+}
+
+#terminal-container {
+    flex: 1;
+
+    display: grid;
+    grid-template-columns: 25% 75%;
+}
+
+#os-logo {
+    padding: 12px;
+}
+
+#os-logo img {
+    min-width: 120px;
+    max-width: 100%;
+    min-height: 120px;
+    max-height: 100%;
+}
+
+#pc-info {
+    padding: 12px 8px;
+
+    border-left: 2px dashed #404040;
+}
+
+.pc-info-el {
+    line-height: 1.6em;
 }

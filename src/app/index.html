@@ -15,35 +15,38 @@
         <section></section>
     </header>
     <main>
-        <section id="terminal">
-            <h1 id="terminal-title" title="Terminal Title">~/My-PC/Information — terminal</h1>
-            <section id="terminal-container">
-                <section id="os-logo">
-                    <img src="" alt="OS logo" title="Logotype of your Operating System"/>
-                </section>
-                <section id="pc-info">
-                    <section id="user">user: <label id="user-value"></label></section>
-                    <hr>
-                    <section id="os">os: <label id="os-value"></label></section>
-                    <section id="kernel">kernel: <label id="kernel-value"></label></section>
-                    <hr>
-                    <section id="browser">browser: <label id="browser-value"></label></section>
-                    <section id="browser-engine">browser engine: <label id="browser-engine-value"></label></section>
-                    <hr>
-                    <section id="cpu">cpu: <label id=""></label></section>
-                    <section id="gpu">gpu: <label id=""></label></section>
-                    <section id="memory">memory: <label id=""></label></section>
-                    <section id="swap">swap: <label id=""></label></section>
-                    <section id="disk">disk: <label id=""></label></section>
-                    <section id="local-ip">local ip: <label id=""></label></section>
-                    <section id="locale">locale: <label id=""></label></section>
-                </section>
+        <div id="terminal-padding">
+            <section id="terminal">
+                <h1 id="terminal-title" title="Terminal Title">~/My-PC/Information — terminal</h1>
+                <hr>
+                <div id="terminal-container">
+                    <section id="os-logo">
+                        <img src="./os-logos/linux.png" alt="OS logo" title="Logotype of your Operating System"/>
+                    </section>
+                    <section id="pc-info">
+                        <section class="pc-info-el" id="user">user: <label id="user-value"></label></section>
+                        <hr>
+                        <section class="pc-info-el" id="os">os: <label id="os-value"></label></section>
+                        <section class="pc-info-el" id="kernel">kernel: <label id="kernel-value"></label></section>
+                        <hr>
+                        <section class="pc-info-el" id="browser">browser: <label id="browser-value"></label></section>
+                        <section class="pc-info-el" id="browser-engine">browser engine: <label id="browser-engine-value"></label></section>
+                        <hr>
+                        <section class="pc-info-el" id="cpu">cpu: <label id="cpu-value"></label></section>
+                        <section class="pc-info-el" id="gpu">gpu: <label id="gpu-value"></label></section>
+                        <section class="pc-info-el" id="memory">memory: <label id="memory-value"></label></section>
+                        <section class="pc-info-el" id="swap">swap: <label id="swap-value"></label></section>
+                        <section class="pc-info-el" id="disk">disk: <label id="disk-value"></label></section>
+                        <section class="pc-info-el" id="local-ip">local ip: <label id="local-ip-value"></label></section>
+                        <section class="pc-info-el" id="locale">locale: <label id="locale-value"></label></section>
+                    </section>
+                </div>
             </section>
-        </section>
+        </div>
     </main>
     <footer>
         <section></section>
     </footer>
-    <script src="../lib/mainScript.js" type="text/js"></script>
+    <script src="../lib/mainScript.js"></script>
 </body>
 </html>
