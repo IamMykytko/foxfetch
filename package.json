@@ -1,5 +1,6 @@
 {
   "dependencies": {
+    "express": "^5.3.0",
     "live-server": "^1.2.2",
     "systeminformation": "^6.3.1",
     "typescript": "^7.1.2"
@@ -13,7 +14,10 @@
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "tsc-main": "tsc ./src/mainScript.ts"
+    "tsc-main": "tsc ./src/mainScript.ts",
+    "build": "tsc && mkdir -p ./dist/app && cp ./src/app/index.html ./dist/app/",
+    "watch": "tsc -w",
+    "dev:server": "tsx watch ./server/server.ts"
   },
   "repository": {
     "type": "git",
@@ -27,5 +31,9 @@
   "bugs": {
     "url": "https://github.com/IamMykytko/foxfatch/issues"
   },
-  "homepage": "https://github.com/IamMykytko/foxfatch#readme"
+  "homepage": "https://github.com/IamMykytko/foxfatch#readme",
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "tsx": "^4.23.16"
+  }
 }
