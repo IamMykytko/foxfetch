@@ -6,7 +6,7 @@
       "name": "foxfatch",
       "dependencies": {
         "live-server": "^1.2.2",
-        "systeminformation": "^5.33.37",
+        "systeminformation": "^6.3.1",
         "typescript": "^7.1.2",
       },
     },
@@ -318,7 +318,7 @@
 
     "string_decoder": ["string_decoder@1.1.1", "", { "dependencies": { "safe-buffer": "~5.1.0" } }, "sha512-n/ShnvDi6FHbbVfviro+WojiFzv+s8MPMHBczVePfUpDJLwoLT0ht1l4YwBCbi8pJAveEEdnkHyPyTP/mzRfwg=="],
 
-    "systeminformation": ["systeminformation@5.33.37", "", { "os": "!aix", "bin": "lib/cli.js" }, "sha512-AD6ZqS80XmeJ5mb3CvANDoii31hAtbCpVGnSgJxCUjiLXiKZY3fnUz68pkGXqJCWTnRl0zkN/7sy5/FomLkbog=="],
+    "systeminformation": ["systeminformation@6.3.1", "", { "os": "!aix", "bin": { "systeminformation": "dist/cli.js" } }, "sha512-hgfojFIBOsYwhwOpaQ+dMGXijoHx0sjA2VAb3tjIsUHzuaDdBp0VmBNiorb9Bsx8Wn98bkZ9KZBEgIOy4Z7fQQ=="],
 
     "through": ["through@2.3.8", "", {}, "sha512-w89qg7PI8wAdvX60bMDP+bFoD5Dvhm9oLheFp5O4a2QF0cSBGsBX4qZmadPMvVqlLJBBci+WqGGOAPvcDeNSVg=="],
 

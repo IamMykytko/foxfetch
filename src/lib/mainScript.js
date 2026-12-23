@@ -1,4 +1,4 @@
-import si from "systeminformation";
+import si from 'systeminformation';
 // Попередній код. Спроба №1
 // Code starts here
 // let SysInfo: { [key: string]: string } = {"user": "user", "os": "os", "cpu": "cpu", "memory": "memory"};
@@ -32,4 +32,3 @@ async function main() {
     }
 }
 main();
-export {};
